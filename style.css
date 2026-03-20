@@ -1,0 +1,27 @@
+/* style.css */
+
+/* Animate fadeIn for hero text */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+.animate-fadeIn {
+  animation: fadeIn 1s ease-out forwards;
+}
+
+/* Card hover shadow & scale already Tailwind handles */
+.card img {
+  border-radius: 1rem; /* slightly rounded images */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+/* Wish section text shadow */
+.wish-section h2 {
+  text-shadow: 2px 2px 8px black;
+}
+
+/* Smooth scroll for anchors */
+html {
+  scroll-behavior: smooth;
+}

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🌙 Ramadan & Eid Planner</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gradient-to-br from-green-900 via-green-800 to-black text-white scroll-smooth">
+
+<!-- NAVBAR -->
+<nav class="fixed top-0 w-full bg-black/60 backdrop-blur-md text-white flex justify-between items-center px-4 py-4 z-50 shadow-lg">
+  <div class="font-bold text-xl">🌙 Ramadan & Eid Planner</div>
+  <div class="md:hidden">
+    <button id="menu-btn" class="focus:outline-none">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"
+           viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+      </svg>
+    </button>
+  </div>
+  <ul id="menu" class="hidden md:flex flex-col md:flex-row gap-4 md:gap-6 text-sm md:text-base">
+      <li><a href="#tracker" class="hover:text-yellow-400 transition">Tracker</a></li>
+      <li><a href="#sehri" class="hover:text-yellow-400 transition">Sehri/Iftar</a></li>
+      <li><a href="#food" class="hover:text-yellow-400 transition">Eid Foods</a></li>
+      <li><a href="#preparation" class="hover:text-yellow-400 transition">Preparation</a></li>
+      <li><a href="#wish" class="hover:text-yellow-400 transition">Eid Wish</a></li>
+  </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="h-screen w-full flex flex-col justify-center items-center text-center relative bg-cover bg-center" style="background-image: url('images/hero.jpg');">
+  <div class="absolute inset-0 bg-black/50"></div>
+  <div class="relative z-10 px-4">
+      <h1 class="text-4xl md:text-6xl font-extrabold text-yellow-400 bg-black/60 px-6 md:px-8 py-4 md:py-6 rounded-2xl shadow-xl animate-pulse">
+        🌙 Ramadan & Eid Planner
+      </h1>
+      <p class="mt-4 md:mt-6 text-sm md:text-lg bg-black/40 px-4 md:px-6 py-2 md:py-3 rounded-xl shadow-md animate-fadeIn">
+        Plan your Ramadan & enjoy Eid beautifully ✨
+      </p>
+  </div>
+</section>
+
+<!-- RAMADAN TRACKER -->
+<section id="tracker" class="py-16 px-6">
+  <h2 class="text-3xl text-center mb-10 font-bold">Ramadan Tracker</h2>
+  <div class="grid md:grid-cols-4 gap-6 text-center">
+      <div class="card group text-center overflow-hidden">
+          <img src="images/namaz.png" class="icon mx-auto mb-2">
+          <p class="text-sm md:text-lg font-semibold group-hover:text-yellow-400 transition-colors duration-300">Namaz</p>
+      </div>
+      <div class="card group text-center overflow-hidden">
+          <img src="images/quran.jpg" class="icon mx-auto mb-2">
+          <p class="text-sm md:text-lg font-semibold group-hover:text-yellow-400 transition-colors duration-300">Quran</p>
+      </div>
+      <div class="card group text-center overflow-hidden">
+          <img src="images/dua.png" class="icon mx-auto mb-2">
+          <p class="text-sm md:text-lg font-semibold group-hover:text-yellow-400 transition-colors duration-300">Dua</p>
+      </div>
+      <div class="card group text-center overflow-hidden">
+          <img src="images/fasting.jpg" class="icon mx-auto mb-2">
+          <p class="text-sm md:text-lg font-semibold group-hover:text-yellow-400 transition-colors duration-300">Fasting</p>
+      </div>
+  </div>
+</section>
+
+<!-- SEHRI & IFTAR -->
+<section id="sehri" class="py-16 px-6">
+  <h2 class="text-3xl text-center mb-10 font-bold">Sehri & Iftar</h2>
+  <div class="flex flex-col md:flex-row justify-center gap-6">
+      <div class="card group text-center overflow-hidden">
+          <img src="images/sehri.jpg" class="food-img mx-auto mb-2">
+          <p class="text-sm md:text-lg font-semibold group-hover:text-yellow-400 transition-colors duration-300">Sehri</p>
+      </div>
+      <div class="card group text-center overflow-hidden">
+          <img src="images/ifter.jpg" class="food-img mx-auto mb-2">
+          <p class="text-sm md:text-lg font-semibold group-hover:text-yellow-400 transition-colors duration-300">Iftar</p>
+      </div>
+  </div>
+</section>
+
+<!-- EID FOOD -->
+<section id="food" class="py-16 px-6">
+  <h2 class="text-3xl text-center mb-10 font-bold">Eid Foods</h2>
+  <div class="grid md:grid-cols-3 gap-6 text-center">
+      <div class="card group text-center overflow-hidden">
+          <img src="images/biriyani.jpg" class="food-img mx-auto mb-2">
+          <p class="text-sm md:text-lg font-semibold group-hover:text-yellow-400 transition-colors duration-300">🍗 Biriyani</p>
+      </div>
+      <div class="card group text-center overflow-hidden">
+          <img src="images/semai.png" class="food-img mx-auto mb-2">
+          <p class="text-sm md:text-lg font-semibold group-hover:text-yellow-400 transition-colors duration-300">🍜 Semai</p>
+      </div>
+      <div class="card group text-center overflow-hidden">
+          <img src="images/kabab.jpg" class="food-img mx-auto mb-2">
+          <p class="text-sm md:text-lg font-semibold group-hover:text-yellow-400 transition-colors duration-300">🍖 Kabab</p>
+      </div>
+      <div class="card group text-center overflow-hidden">
+          <img src="images/fuchka.jpg" class="food-img mx-auto mb-2">
+          <p class="text-sm md:text-lg font-semibold group-hover:text-yellow-400 transition-colors duration-300">🍜 Fuchka</p>
+      </div>
+      <div class="card group text-center overflow-hidden">
+          <img src="images/pasta.jpg" class="food-img mx-auto mb-2">
+          <p class="text-sm md:text-lg font-semibold group-hover:text-yellow-400 transition-colors duration-300">🍝 Pasta</p>
+      </div>
+  </div>
+</section>
+
+<!-- EID PREPARATION -->
+<section id="preparation" class="py-16 px-6">
+  <h2 class="text-3xl text-center mb-10 font-bold">Eid Preparation</h2>
+  <div class="grid md:grid-cols-4 gap-6 text-center">
+      <div class="card group text-center overflow-hidden">
+          <img src="images/shopping.jpg" class="food-img mx-auto mb-2">
+          <p class="text-sm md:text-lg font-semibold group-hover:text-yellow-400 transition-colors duration-300">Shopping</p>
+      </div>
+      <div class="card group text-center overflow-hidden">
+          <img src="images/dress.jpg" class="food-img mx-auto mb-2">
+          <p class="text-sm md:text-lg font-semibold group-hover:text-yellow-400 transition-colors duration-300">Dress Ready</p>
+      </div>
+      <div class="card group text-center overflow-hidden">
+          <img src="images/friends.jpg" class="food-img mx-auto mb-2">
+          <p class="text-sm md:text-lg font-semibold group-hover:text-yellow-400 transition-colors duration-300">Friends Get Together</p>
+      </div>
+      <div class="card group text-center overflow-hidden">
+          <img src="images/family.jpg" class="food-img mx-auto mb-2">
+          <p class="text-sm md:text-lg font-semibold group-hover:text-yellow-400 transition-colors duration-300">Family Get Together</p>
+      </div>
+      <div class="card group text-center overflow-hidden">
+          <img src="images/gift.jpg" class="food-img mx-auto mb-2">
+          <p class="text-sm md:text-lg font-semibold group-hover:text-yellow-400 transition-colors duration-300">Gifts Ready</p>
+      </div>
+  </div>
+</section>
+
+<!-- EID WISH -->
+<section id="wish" class="h-screen w-full relative bg-cover bg-center bg-no-repeat" style="background-image: url('images/eid-bg.jpg');">
+  <div class="absolute inset-0 bg-black/30"></div>
+  <div class="relative z-10 flex justify-center items-center h-full">
+      <h2 class="text-5xl md:text-6xl font-extrabold text-yellow-400 bg-black/60 inline-block px-8 py-4 rounded-xl shadow-lg animate-pulse text-center">
+        🌙 Eid Mubarak 🌙
+      </h2>
+  </div>
+</section>
+
+<script>
+const btn = document.getElementById('menu-btn');
+const menu = document.getElementById('menu');
+btn.addEventListener('click', () => {
+    menu.classList.toggle('hidden');
+});
+</script>
+
+</body>
+</html>
